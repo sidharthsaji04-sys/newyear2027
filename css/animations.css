@@ -1,0 +1,14 @@
+.star   { animation: twinkle 3s ease-in-out infinite alternate; }
+.screen { animation: appear .8s ease; }
+.gift   { animation: float 2.5s ease-in-out infinite alternate; }
+button  { transition: transform .2s, box-shadow .2s; }
+button:hover { transform: translateY(-3px); box-shadow: 0 0 25px rgba(245, 213, 138, .6); }
+
+@keyframes twinkle { from { opacity: .1; } to { opacity: .8; } }
+@keyframes appear  { from { opacity: 0; transform: translateY(16px); } }
+@keyframes float   { to { transform: translateY(-14px); } }
+
+/* respect people who turn animations off on their device */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
